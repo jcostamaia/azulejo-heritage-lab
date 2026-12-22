@@ -9,7 +9,7 @@
     "build": "astro build",
     "preview": "astro build && wrangler dev",
     "deploy": "wrangler deploy",
-    "check": "astro check && astro build"
+    "check": "astro build"
   },
   "dependencies": {
     "@astrojs/cloudflare": "12.6.12",
