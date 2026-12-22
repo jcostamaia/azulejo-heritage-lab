@@ -1,0 +1,19 @@
+---
+const links = [
+  { label: "Bespoke Tiles", href: "#bespoke-tiles" },
+  { label: "Architectural Projects", href: "#architectural-projects" },
+  { label: "Workshops", href: "#workshops" },
+  { label: "The Studio", href: "#the-studio" },
+  { label: "Contact", href: "#contact" }
+];
+---
+<header class="site-header">
+  <a class="wordmark" href="/" aria-label="Azulejo Heritage Lab home">
+    <span class="wordmark-main">AZULEJO HERITAGE LAB</span>
+    <span class="wordmark-sub">BY COSTA MAIA CERÂMICA</span>
+  </a>
+  <nav aria-label="Main navigation">
+    {links.map((link) => <a href={link.href}>{link.label}</a>)}
+    <a class="language-link" href="/pt/">PT</a>
+  </nav>
+</header>
