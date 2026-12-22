@@ -1,0 +1,22 @@
+{
+  "name": "azulejo-heritage-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro build && wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "astro check && astro build"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "12.6.12",
+    "astro": "5.16.9"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "wrangler": "4.136.1"
+  }
+}
