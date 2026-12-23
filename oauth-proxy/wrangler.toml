@@ -1,0 +1,7 @@
+name = "azulejo-heritage-lab-oauth"
+main = "src/index.ts"
+compatibility_date = "2026-12-23"
+workers_dev = true
+
+[vars]
+GITHUB_REPO_PRIVATE = "0"
