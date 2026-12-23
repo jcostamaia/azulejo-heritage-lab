@@ -12,8 +12,19 @@ const links = [
     <span class="wordmark-main">AZULEJO HERITAGE LAB</span>
     <span class="wordmark-sub">BY COSTA MAIA CERÂMICA</span>
   </a>
-  <nav aria-label="Main navigation">
+
+  <nav class="desktop-nav" aria-label="Main navigation">
     {links.map((link) => <a href={link.href}>{link.label}</a>)}
     <span class="language-link language-coming-soon" aria-label="Portuguese version coming soon">PT</span>
   </nav>
+
+  <details class="mobile-menu">
+    <summary aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </summary>
+    <nav aria-label="Mobile navigation">
+      {links.map((link) => <a href={link.href}>{link.label}</a>)}
+      <span class="language-link language-coming-soon" aria-label="Portuguese version coming soon">PT</span>
+    </nav>
+  </details>
 </header>
