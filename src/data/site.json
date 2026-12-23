@@ -1,0 +1,60 @@
+{
+  "hero": {
+    "eyebrow": "PORTUGUESE CERAMIC CRAFT",
+    "title": "The art of Portuguese azulejo.",
+    "subtitle": "Traditional craftsmanship. Contemporary design.",
+    "paragraphs": [
+      "Rooted in Portugal's rich azulejo tradition, Azulejo Heritage Lab creates bespoke hand-painted tiles and ceramic objects, combining traditional techniques with contemporary design.",
+      "From personalised institutional gifts and corporate commissions to architectural projects and creative workshops, each project is thoughtfully developed and handcrafted in Portugal."
+    ],
+    "linkLabel": "Discuss a project",
+    "link": "#contact",
+    "image": ""
+  },
+  "sections": [
+    {
+      "id": "bespoke-tiles",
+      "eyebrow": "01 / BESPOKE TILES",
+      "title": "Bespoke Tiles",
+      "paragraphs": [
+        "Custom hand-painted tiles and ceramic objects created to mark special occasions, communicate identity and make lasting impressions.",
+        "From individual bespoke pieces to coordinated collections, each project is developed around the client's vision and brought to life through traditional Portuguese craftsmanship and contemporary design."
+      ],
+      "image": "",
+      "imageAlt": "Bespoke hand-painted tiles and ceramic objects"
+    },
+    {
+      "id": "architectural-projects",
+      "eyebrow": "02 / ARCHITECTURAL PROJECTS",
+      "title": "Architectural Projects",
+      "paragraphs": [
+        "Bespoke ceramic solutions for architectural and interior design projects.",
+        "From decorative tile panels to custom wall coverings and unique installations, each project combines traditional Portuguese azulejo techniques with contemporary design, developed in close collaboration with clients, architects and designers."
+      ],
+      "image": "",
+      "imageAlt": "Architectural tile panels, wall coverings and installations"
+    },
+    {
+      "id": "workshops",
+      "eyebrow": "03 / WORKSHOPS & EXPERIENCES",
+      "title": "Workshops & Experiences",
+      "paragraphs": [
+        "An introduction to the art of Portuguese azulejo through hands-on creative experiences.",
+        "Designed for private groups, corporate events and special occasions, our workshops invite participants to explore traditional tile painting techniques and create their own hand-painted piece."
+      ],
+      "image": "",
+      "imageAlt": "Participants painting Portuguese azulejos"
+    }
+  ],
+  "studio": {
+    "eyebrow": "04 / THE STUDIO",
+    "title": "Rooted in tradition. Made for today.",
+    "paragraphs": [
+      "Azulejo Heritage Lab is a Portuguese ceramic studio dedicated to the art and craft of traditional azulejo.",
+      "Combining family heritage, technical knowledge and contemporary design, each piece is developed and produced by hand in our Lisbon studio. We value the authenticity of traditional techniques, the attention to detail and the individuality that define handmade ceramics.",
+      "Our work reflects a commitment to preserving Portuguese craftsmanship while exploring new creative possibilities."
+    ],
+    "image": "",
+    "imageAlt": "The studio and handmade production process"
+  }
+}
