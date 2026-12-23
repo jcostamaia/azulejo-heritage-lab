@@ -63,7 +63,7 @@ export default {
       const code = url.searchParams.get("code");
       const state = url.searchParams.get("state");
       const cookie = request.headers.get("Cookie") ?? "";
-      const storedState = cookie.match(/(?:^|;\\s*)decap_oauth_state=([^;]+)/)?.[1];
+      const storedState = cookie.match(/(?:^|;\s*)decap_oauth_state=([^;]+)/)?.[1];
 
       if (!code || !state || !storedState || state !== storedState) {
         return new Response("OAuth state validation failed. Please close this window and try again.", { status: 400 });
