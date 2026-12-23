@@ -86,3 +86,5 @@ h2 { font-size: clamp(36px, 4vw, 52px); line-height: 1.12; letter-spacing: -.025
   .hero-image { min-height: 290px; }
   .footer-bottom { flex-direction: column; margin-top: 55px; }
 }
+/* Uploaded photographs keep the same editorial proportions as the placeholders. */
+.hero-photo, .section-photo, .studio-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
