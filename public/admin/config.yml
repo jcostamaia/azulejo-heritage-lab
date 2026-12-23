@@ -1,0 +1,62 @@
+backend:
+  name: github
+  repo: jcostamaia/azulejo-heritage-lab
+  branch: main
+  base_url: https://YOUR-DECAP-PROXY.workers.dev
+  auth_endpoint: auth
+
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+publish_mode: simple
+show_preview_links: true
+
+collections:
+  - name: homepage
+    label: Homepage
+    files:
+      - name: homepage
+        label: Homepage content
+        file: src/data/site.json
+        format: json
+        fields:
+          - label: Main banner
+            name: hero
+            widget: object
+            fields:
+              - { label: Small heading, name: eyebrow, widget: string }
+              - { label: Main title, name: title, widget: string }
+              - { label: Subtitle, name: subtitle, widget: string }
+              - label: Text paragraphs
+                name: paragraphs
+                widget: list
+                field: { label: Paragraph, name: paragraph, widget: text }
+              - { label: Link label, name: linkLabel, widget: string }
+              - { label: Link destination, name: link, widget: string }
+              - { label: Main photograph, name: image, widget: image, required: false, choose_url: false }
+          - label: Main sections
+            name: sections
+            widget: list
+            summary: '{{fields.title}}'
+            fields:
+              - { label: Section ID (do not change), name: id, widget: string }
+              - { label: Small heading, name: eyebrow, widget: string }
+              - { label: Title, name: title, widget: string }
+              - label: Text paragraphs
+                name: paragraphs
+                widget: list
+                field: { label: Paragraph, name: paragraph, widget: text }
+              - { label: Photograph, name: image, widget: image, required: false, choose_url: false }
+              - { label: Image description, name: imageAlt, widget: string }
+          - label: Studio
+            name: studio
+            widget: object
+            fields:
+              - { label: Small heading, name: eyebrow, widget: string }
+              - { label: Title, name: title, widget: string }
+              - label: Text paragraphs
+                name: paragraphs
+                widget: list
+                field: { label: Paragraph, name: paragraph, widget: text }
+              - { label: Studio photograph, name: image, widget: image, required: false, choose_url: false }
+              - { label: Image description, name: imageAlt, widget: string }
