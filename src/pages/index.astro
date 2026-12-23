@@ -1,74 +1,59 @@
 ---
 import SiteLayout from "../layouts/SiteLayout.astro";
+import content from "../data/site.json";
 ---
 <SiteLayout>
   <section class="hero section-shell">
     <div class="hero-copy">
-      <p class="eyebrow">PORTUGUESE CERAMIC CRAFT</p>
-      <h1>The art of Portuguese azulejo.</h1>
-      <p class="hero-subtitle">Traditional craftsmanship. Contemporary design.</p>
+      <p class="eyebrow">{content.hero.eyebrow}</p>
+      <h1>{content.hero.title}</h1>
+      <p class="hero-subtitle">{content.hero.subtitle}</p>
       <div class="hero-description">
-        <p>Rooted in Portugal's rich azulejo tradition, Azulejo Heritage Lab creates bespoke hand-painted tiles and ceramic objects, combining traditional techniques with contemporary design.</p>
-        <p>From personalised institutional gifts and corporate commissions to architectural projects and creative workshops, each project is thoughtfully developed and handcrafted in Portugal.</p>
+        {content.hero.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
       </div>
-      <a class="text-link" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href={content.hero.link}>{content.hero.linkLabel} <span aria-hidden="true">↗</span></a>
     </div>
-    <div class="image-placeholder hero-image" role="img" aria-label="Main studio photograph to be added">
-      <span>MAIN PHOTOGRAPH</span>
-      <small>Replace with an original photograph of three overlapping tiles</small>
-    </div>
+    {content.hero.image ? (
+      <img class="hero-image hero-photo" src={content.hero.image} alt="Hand-painted Portuguese azulejo tiles" />
+    ) : (
+      <div class="image-placeholder hero-image" role="img" aria-label="Main studio photograph to be added">
+        <span>MAIN PHOTOGRAPH</span>
+        <small>Replace with an original photograph of three overlapping tiles</small>
+      </div>
+    )}
   </section>
 
-  <section class="editorial-section section-shell" id="bespoke-tiles">
-    <div class="section-copy">
-      <p class="eyebrow">01 / BESPOKE TILES</p>
-      <h2>Bespoke Tiles</h2>
-      <p>Custom hand-painted tiles and ceramic objects created to mark special occasions, communicate identity and make lasting impressions.</p>
-      <p>From individual bespoke pieces to coordinated collections, each project is developed around the client's vision and brought to life through traditional Portuguese craftsmanship and contemporary design.</p>
-    </div>
-    <div class="image-placeholder section-image" role="img" aria-label="Bespoke tile and ceramic collection photographs to be added">
-      <span>PRODUCT PHOTOGRAPHY</span>
-      <small>Individual pieces and coordinated collections</small>
-    </div>
-  </section>
-
-  <section class="editorial-section editorial-reverse section-shell" id="architectural-projects">
-    <div class="section-copy">
-      <p class="eyebrow">02 / ARCHITECTURAL PROJECTS</p>
-      <h2>Architectural Projects</h2>
-      <p>Bespoke ceramic solutions for architectural and interior design projects.</p>
-      <p>From decorative tile panels to custom wall coverings and unique installations, each project combines traditional Portuguese azulejo techniques with contemporary design, developed in close collaboration with clients, architects and designers.</p>
-    </div>
-    <div class="image-placeholder section-image" role="img" aria-label="Architectural tile project photograph to be added">
-      <span>ARCHITECTURAL PHOTOGRAPHY</span>
-      <small>Tile panels, wall coverings and installations</small>
-    </div>
-  </section>
-
-  <section class="editorial-section section-shell" id="workshops">
-    <div class="section-copy">
-      <p class="eyebrow">03 / WORKSHOPS &amp; EXPERIENCES</p>
-      <h2>Workshops &amp; Experiences</h2>
-      <p>An introduction to the art of Portuguese azulejo through hands-on creative experiences.</p>
-      <p>Designed for private groups, corporate events and special occasions, our workshops invite participants to explore traditional tile painting techniques and create their own hand-painted piece.</p>
-    </div>
-    <div class="image-placeholder section-image" role="img" aria-label="Tile painting workshop photograph to be added">
-      <span>WORKSHOP PHOTOGRAPHY</span>
-      <small>People taking part in a hands-on experience</small>
-    </div>
-  </section>
+  {content.sections.map((section, index) => (
+    <section class:list={["editorial-section", "section-shell", index === 1 && "editorial-reverse"]} id={section.id}>
+      <div class="section-copy">
+        <p class="eyebrow">{section.eyebrow}</p>
+        <h2>{section.title}</h2>
+        {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+      {section.image ? (
+        <img class="section-image section-photo" src={section.image} alt={section.imageAlt} />
+      ) : (
+        <div class="image-placeholder section-image" role="img" aria-label={section.imageAlt}>
+          <span>{section.title.toUpperCase()}</span>
+          <small>Original project photography to be added</small>
+        </div>
+      )}
+    </section>
+  ))}
 
   <section class="studio-section section-shell" id="the-studio">
-    <div class="studio-image image-placeholder" role="img" aria-label="Studio and handmade production photograph to be added">
-      <span>THE STUDIO</span>
-      <small>Original photograph of the atelier and making process</small>
-    </div>
+    {content.studio.image ? (
+      <img class="studio-image studio-photo" src={content.studio.image} alt={content.studio.imageAlt} />
+    ) : (
+      <div class="studio-image image-placeholder" role="img" aria-label={content.studio.imageAlt}>
+        <span>THE STUDIO</span>
+        <small>Original photograph of the atelier and making process</small>
+      </div>
+    )}
     <div class="studio-copy">
-      <p class="eyebrow">04 / THE STUDIO</p>
-      <h2>Rooted in tradition. Made for today.</h2>
-      <p>Azulejo Heritage Lab is a Portuguese ceramic studio dedicated to the art and craft of traditional azulejo.</p>
-      <p>Combining family heritage, technical knowledge and contemporary design, each piece is developed and produced by hand in our Lisbon studio. We value the authenticity of traditional techniques, the attention to detail and the individuality that define handmade ceramics.</p>
-      <p>Our work reflects a commitment to preserving Portuguese craftsmanship while exploring new creative possibilities.</p>
+      <p class="eyebrow">{content.studio.eyebrow}</p>
+      <h2>{content.studio.title}</h2>
+      {content.studio.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
     </div>
   </section>
 </SiteLayout>
